@@ -1,0 +1,136 @@
+{
+  "title": "Seoul Subway Transfer Station SVG Coordinates",
+  "description": "Precise transfer station coordinates from SVG stn-transfer group",
+  "coordinate_system": "SVG coordinate system (0 0 5724 6516)",
+  "total_transfers": 25,
+  "extraction_date": "2025-08-01",
+  "accuracy_threshold": "100px",
+  "transfer_stations": {
+    "강남": {
+      "x": 3851.918,
+      "y": 2663.7813,
+      "type": "transfer",
+      "accuracy": "high",
+      "distance_from_station": 0.23356731363770933
+    },
+    "강동": {
+      "x": 4355.918,
+      "y": 2699.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 69.0823461796865
+    },
+    "종로3가": {
+      "x": 3347.918,
+      "y": 2411.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 88.00680515556752
+    },
+    "시청": {
+      "x": 3167.918,
+      "y": 2411.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 24.218838817953166
+    },
+    "서울역": {
+      "x": 3167.918,
+      "y": 2519.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 39.21878572431829
+    },
+    "개롱": {
+      "x": 4463.918,
+      "y": 3023.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 51.12440663411182
+    },
+    "당산": {
+      "x": 2591.918,
+      "y": 2699.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 54.471515580990015
+    },
+    "아현": {
+      "x": 3059.7617,
+      "y": 2483.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 54.479812927175196
+    },
+    "청구": {
+      "x": 3490.918,
+      "y": 2483.2813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 56.98213100341179
+    },
+    "종로5가": {
+      "x": 3419.918,
+      "y": 2339.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 66.9089721464171
+    },
+    "대림": {
+      "x": 2447.918,
+      "y": 3239.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 87.13227616497795
+    },
+    "신길": {
+      "x": 2808.0,
+      "y": 2916.0,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 92.88554677666465
+    },
+    "봉천": {
+      "x": 2844.0,
+      "y": 3204.0,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 78.587530817554
+    },
+    "한성대입구": {
+      "x": 3492.0,
+      "y": 2124.0,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 79.19595949289332
+    },
+    "서초": {
+      "x": 3491.918,
+      "y": 3095.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 79.29290607418801
+    },
+    "방이": {
+      "x": 4463.918,
+      "y": 2879.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 80.21874191041631
+    },
+    "상왕십리": {
+      "x": 3600.918,
+      "y": 2338.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 90.17946747286761
+    },
+    "혜화": {
+      "x": 3491.918,
+      "y": 2339.7813,
+      "type": "transfer",
+      "accuracy": "medium",
+      "distance_from_station": 94.35026207536484
+    }
+  }
+}
